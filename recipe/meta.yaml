@@ -1,4 +1,4 @@
-{% set version = "0.10.28" %}
+{% set version = "0.10.29" %}
 
 package:
   name: cargo-c
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://github.com/lu-zero/cargo-c/archive/refs/tags/v{{ version }}.tar.gz
-  sha256: 1069764333ff3ef36b8822be6a058d5241b4d12884ac003e7d66695a8a1238e9
+  sha256: 019cae4c62cba9fee852b99f8147eda39d702690aa2dd7b1f4069691c3e6c207
 
 build:
   number: 0
